@@ -1,4 +1,4 @@
-# 
+# Automático PowerToys scripts para Mac OS | Exclusivo PowerToys scripts para PC Windows. Con ajuste de CPU y organización de escritorio — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
